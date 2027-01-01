@@ -1,4 +1,3 @@
-
 <?php
 
 if (!defined('QA_VERSION')) {
@@ -6,6 +5,7 @@ if (!defined('QA_VERSION')) {
     exit;
 }
 
+require_once dirname(__FILE__) . '/../inc/following-feed-utils.php';
 require_once QA_INCLUDE_DIR . 'app/messages.php';
 
 class following_feed_page

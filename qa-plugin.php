@@ -5,8 +5,6 @@ if (!defined('QA_VERSION')) {
     exit;
 }
 
-require_once dirname(__FILE__) . '/inc/following-feed-utils.php';
-
 define('FOLLOWING_FEED_PAGE_PATH', 'following-feed');
 
 qa_register_plugin_module(

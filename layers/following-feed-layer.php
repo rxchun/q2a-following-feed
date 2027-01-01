@@ -15,7 +15,13 @@ class qa_html_theme_layer extends qa_html_theme_base
      */
     private function is_following_feed_page()
     {
-        return qa_request_part(0) === following_feed_page_path();
+        $slug = trim((string)qa_opt('following_feed_page_slug'));
+
+        if ($slug === '') {
+            $slug = FOLLOWING_FEED_PAGE_PATH;
+        }
+
+        return qa_request_part(0) === $slug;
     }
 
 

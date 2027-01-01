@@ -13,6 +13,8 @@ class following_feed_admin
      */
     public function admin_form(&$qa_content)
     {
+        require_once dirname(__FILE__) . '/../inc/following-feed-utils.php';
+        
         $saved = false;
 
         if (qa_clicked('following_feed_save_options')) {
