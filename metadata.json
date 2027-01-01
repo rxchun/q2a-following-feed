@@ -1,0 +1,17 @@
+{
+    "name": "Following Feed",
+    "uri": "https://github.com/rxchun/q2a-following-feed",
+    "description": "A lightweight plugin that transforms Q2A's native wall posts into a community blogging experience, bringing public posts from followed users together in a chronological feed.",
+    "version": "1.0",
+    "date": "2026-12-21",
+
+    "released": "2026-12-21",
+    "author": "Chun",
+    "author_uri": "https://rxchun.github.io/?ref=github-q2a-following-feed",
+    "license": "GPLv2",
+    "update_uri": "https://raw.githubusercontent.com/rxchun/q2a-following-feed/master/metadata.json",
+    "max_q2a": "1.8.8",
+    "min_q2a": "1.8.6",
+    "min_php": "5.4",
+    "load_order": "after_db_init"
+}
