@@ -32,7 +32,7 @@ The feed automatically displays public wall posts published by users they follow
 
 ## Screenshots
 
-![Following Feed](screenshots/screenshot.jpg)
+![Following Feed](screenshots/screenshot.JPG)
 
 ## Language Support
 
